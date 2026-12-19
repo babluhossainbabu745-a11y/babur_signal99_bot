@@ -2,8 +2,8 @@ import time
 import requests
 import random
 
-TOKEN = "এখানে_তোমার_Telegram_Bot_Token"
-CHAT_ID = "এখানে_তোমার_Chat_ID"
+TOKEN = "9210390370:AAFkA6n4Fe8hRe-IMI_SPypwN6PVbAxQXI Telegram_Bot_Token"
+CHAT_ID = "8742356707_Chat_ID"
 
 def send(msg):
     url = f"https://api.telegram.org/bot{TOKEN}/sendMessage"
